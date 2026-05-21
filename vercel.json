@@ -23,6 +23,8 @@
   ],
   "rewrites": [
     { "source": "/history", "destination": "/history.html" },
+    { "source": "/website-presentation", "destination": "/presentation.html" },
+    { "source": "/bigstop-partner", "destination": "/bigstop-partner.html" },
     { "source": "/boss-siomai", "destination": "/boss-siomai.html" },
     { "source": "/awards", "destination": "/awards.html" },
     { "source": "/bigstop-franchise-kit", "destination": "/bigstop-franchise-kit.html" },

@@ -139,10 +139,20 @@ function isAllowedOrigin(origin, requestHost = "") {
   });
 }
 
-// Agent credentials — replace / move to DB in production
+// Agent credentials — set via environment variables
 const AGENTS = [
-  { id: "agent_1", username: "admin",  password: "admin123",  name: "Admin Agent"  },
-  { id: "agent_2", username: "agent1", password: "agent123",  name: "Support Agent" },
+  {
+    id: "agent_1",
+    username: process.env.ADMIN_USERNAME || "admin",
+    password: process.env.ADMIN_PASSWORD || "admin123",
+    name:     process.env.ADMIN_NAME     || "Admin Agent",
+  },
+  {
+    id: "agent_2",
+    username: process.env.AGENT1_USERNAME || "agent1",
+    password: process.env.AGENT1_PASSWORD || "agent123",
+    name:     process.env.AGENT1_NAME     || "Support Agent",
+  },
 ];
 
 // Anthropic client

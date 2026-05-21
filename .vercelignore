@@ -1,0 +1,12 @@
+node_modules
+backend
+Live chat system
+dist
+*.log
+.env
+.env.*
+
+# Large video files — host these on YouTube/Cloudinary instead
+public/BOSS SIOAMI SECTION/INTRO HHC COMPANY LOGO'S (2).mp4
+public/assets/videos
+public/Blesscent Marketing  Corporate Video by Nice Print Photography.mp4

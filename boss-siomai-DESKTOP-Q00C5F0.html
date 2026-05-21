@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boss Siomai - HHC Franchise Hub</title>
+      <link rel="icon" type="image/png" href="/logo.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="subpage bigstop-page siomai-page">
+  <!-- Background audio -->
+  <audio id="bg-audio" src="MUSIC/BOSS SIOMAI - Advertising Jingle.mp3" preload="auto" loop></audio>
+  <button id="audioToggle" class="audio-toggle" type="button" aria-pressed="true">Pause Music</button>
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="/" class="nav-brand">
+        <span class="nav-brand-text">
+          <span>HHC Franchise Hub</span>
+          <span>Franchise Solutions</span>
+        </span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/" class="nav-link">Home</a></li>
+        <li class="nav-dropdown">
+          <a href="/#about" class="nav-link nav-dropdown-toggle">
+            About Us
+            <svg class="dropdown-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none">
+              <path d="M2 4L5 7L8 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </a>
+          <ul class="nav-dropdown-menu">
+            <li><a href="/history" class="dropdown-link">History</a></li>
+            <li><a href="/founder" class="dropdown-link">Founder's Corner</a></li>
+            <li><a href="/seals" class="dropdown-link">Seals of Approval</a></li>
+            <li><a href="/awards" class="dropdown-link">Awards and Recognition</a></li>
+          </ul>
+        </li>
+        <li class="nav-dropdown">
+          <a href="/#franchises" class="nav-link nav-dropdown-toggle">
+            Franchises
+            <svg class="dropdown-arrow" width="10" height="10" viewBox="0 0 10 10" fill="none">
+              <path d="M2 4L5 7L8 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </a>
+          <ul class="nav-dropdown-menu">
+            <li><a href="/bigstop" class="dropdown-link">BIGSTOP</a></li>
+            <li><a href="/herrera-pharmacy" class="dropdown-link">Herrera Pharmacy</a></li>
+            <li><a href="/boss-siomai" class="dropdown-link">Boss Siomai</a></li>
+            <li><a href="/boss-chickn" class="dropdown-link">Boss Chickn</a></li>
+            <li><a href="/boss-fries" class="dropdown-link">Boss Fries</a></li>
+            <li><a href="/burger2go" class="dropdown-link">Burger2Go</a></li>
+            <li><a href="/noodle-king" class="dropdown-link">Noodle King</a></li>
+          </ul>
+        </li>
+        <li><a href="/branches" class="nav-link">Branches</a></li>
+        <li><a href="/#stories" class="nav-link">Stories</a></li>
+        <li><a href="/#contact-email" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="/#franchises" class="btn-outline">View Opportunities</a>
+        <a href="/#contact-email" class="btn-primary">Franchise Now <span>&rarr;</span></a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Urgency bar -->
+  <div class="timer-bar">
+    &#128293; <strong>LIMITED TIME OFFER</strong> &mdash; Ends in:
+    <strong id="countdown">23:59:59</strong> &nbsp;|&nbsp;
+    Only a few slots remaining!
+  </div>
+
+  <main class="bigstop-layout">
+    <section class="bigstop-showcase">
+      <div class="container">
+        <div class="bigstop-hero-grid">
+          <div class="bigstop-hero-copy">
+            <p class="bigstop-kicker">Boss Siomai Franchise</p>
+            <h1>Bossing sa Lasa, Swak sa Bulsa</h1>
+            <p>
+              Launch a high-demand food stall brand loved by Filipino customers for flavor, value, and repeat daily sales in busy commercial locations.
+            </p>
+            <a href="/#contact-email" class="bigstop-hero-button">
+              Request Franchise Details <span>&rarr;</span>
+            </a>
+          </div>
+          <aside class="bigstop-hero-card" aria-label="Boss Siomai featured visual">
+            <div class="bigstop-hero-card-visual">
+              <img src="/Copy%20of%20BOSS%20SIOMAI2%20horizontal.png" alt="Boss Siomai logo" />
+            </div>
+            <a href="/#franchises" class="bigstop-card-button">
+              View Opportunities <span>&rarr;</span>
+            </a>
+          </aside>
+        </div>
+
+        <div class="bigstop-proof-grid">
+          <div class="bigstop-proof-media">
+            <img src="/Boss%20Siomai%20MENU.jpg" alt="Boss Siomai menu and combo offer display" />
+          </div>
+          <div class="bigstop-proof-side">
+            <div class="bigstop-proof-media bigstop-proof-media-mini">
+              <img src="Boss Siomai header.jpg" alt="Boss Siomai product lineup and promo visual" />
+            </div>
+            <div class="bigstop-proof-media bigstop-proof-media-mini">
+              <img src="Boss Siomai highlight.jpg" alt="Boss Siomai product highlight" />
+            </div>
+            <p>
+              With multiple best-selling variants and affordable combo pricing, Boss Siomai is built for fast turnover and strong repeat purchases in high-foot-traffic sites.
+            </p>
+            <div class="bigstop-stat-stack">
+              <article class="bigstop-stat-card">
+                <strong>6+</strong>
+                <span>popular siomai variants customers already know</span>
+              </article>
+              <article class="bigstop-stat-card">
+                <strong>5+1 Promo</strong>
+                <span>high-conversion offer model for daily volume</span>
+              </article>
+              <article class="bigstop-stat-card">
+                <strong>Stall-ready</strong>
+                <span>compact setup suitable for malls, schools, and terminals</span>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bigstop-reasons section">
+      <div class="container">
+        <div class="section-header bigstop-section-header">
+          <p class="section-kicker">Why Partner With Us</p>
+          <h2 class="section-title">4 Reasons Why Boss Siomai Is a Smart Franchise Pick</h2>
+        </div>
+        <div class="bigstop-reasons-grid">
+          <article class="bigstop-reason-card">
+            <span class="bigstop-reason-number">1</span>
+            <h3>Strong Brand Recall</h3>
+            <p>A familiar and trusted snack brand with broad appeal across age groups and locations.</p>
+          </article>
+          <article class="bigstop-reason-card">
+            <span class="bigstop-reason-number">2</span>
+            <h3>Easy Operations</h3>
+            <p>Straightforward food prep and service flow that is simple to train and maintain.</p>
+          </article>
+          <article class="bigstop-reason-card">
+            <span class="bigstop-reason-number">3</span>
+            <h3>Repeatable Demand</h3>
+            <p>Affordable daily pricing supports frequent repeat orders and consistent customer traffic.</p>
+          </article>
+          <article class="bigstop-reason-card">
+            <span class="bigstop-reason-number">4</span>
+            <h3>Launch Support</h3>
+            <p>Guidance from setup to opening, including equipment, branding, and supply coordination.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="siomai-why section" aria-labelledby="siomai-why-title">
+      <div class="container siomai-why-grid">
+        <div class="siomai-why-left">
+          <p class="section-kicker">Why Franchise with Boss Siomai?</p>
+          <h2 id="siomai-why-title">Bossing sa Lasa, Swak sa Bulsa</h2>
+          <p class="siomai-why-lede">Lean operations, strong recall, and all-day demand make Boss Siomai a quick-win food cart for busy spots.</p>
+          <div class="siomai-why-brand" aria-hidden="true">
+            <img src="BOSS%20SIOAMI%20SECTION/Boss%20Siomai%20Food%20Cart%20%28OPEN%20FOR%20FRANCHISE%29.jpg" alt="Boss Siomai food cart visual" />
+          </div>
+        </div>
+        <div class="siomai-why-right">
+          <ul class="siomai-why-list">
+            <li>
+              <span class="siomai-why-bullet"></span>
+              <div>
+                <strong>Strong brand recall</strong>
+                <p>Customers already know the mascot, the menu, and the taste.</p>
+              </div>
+            </li>
+            <li>
+              <span class="siomai-why-bullet"></span>
+              <div>
+                <strong>High product demand</strong>
+                <p>Siomai is a proven daily staple across malls, terminals, and schools.</p>
+              </div>
+            </li>
+            <li>
+              <span class="siomai-why-bullet"></span>
+              <div>
+                <strong>Operationally simple &amp; scalable</strong>
+                <p>Small team, fast prep, and playbooked workflows keep service smooth.</p>
+              </div>
+            </li>
+            <li>
+              <span class="siomai-why-bullet"></span>
+              <div>
+                <strong>Affordable pricing attracts daily customers</strong>
+                <p>Value-led combos bring repeat visits and steady volume.</p>
+              </div>
+            </li>
+            <li>
+              <span class="siomai-why-bullet"></span>
+              <div>
+                <strong>Proven business system + ongoing support</strong>
+                <p>Training, supply alignment, and opening assistance are built in.</p>
+              </div>
+            </li>
+            <li>
+              <span class="siomai-why-bullet"></span>
+              <div>
+                <strong>Territorial exclusivity</strong>
+                <p>Protect your zone with defined area coverage.</p>
+              </div>
+            </li>
+            <li>
+              <span class="siomai-why-bullet"></span>
+              <div>
+                <strong>Affordable franchise with bigger profit returns</strong>
+                <p>Low barrier to start, designed for fast payback in high-traffic sites.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="siomai-packages section">
+      <div class="container">
+        <div class="siomai-packages-logo">
+          <img src="BOSS%20SIOAMI%20SECTION/Boss%20Siomai%20Food%20Cart%20%28OPEN%20FOR%20FRANCHISE%29.jpg" alt="Boss Siomai food cart visual" />
+        </div>
+        <div class="section-header">
+          <p class="section-kicker">Package Visuals</p>
+          <h2 class="section-title">Choose the Boss Siomai setup that fits you</h2>
+        </div>
+        <div class="package-filters" aria-label="Package quick filter">
+          <button type="button" class="pill active" data-package-filter="all">All</button>
+          <button type="button" class="pill" data-package-filter="mobile">Mobile</button>
+          <button type="button" class="pill" data-package-filter="stationary">Stationary</button>
+          <button type="button" class="pill" data-package-filter="reseller">Reseller</button>
+        </div>
+
+        <div class="siomai-packages-grid">
+          <article class="siomai-package-card" data-package-type="stationary">
+            <div class="package-thumb">
+              <img src="BOSS%20SIOAMI%20SECTION/Copy%20of%20foodcart.jpg" alt="Boss Siomai Food Cart poster thumbnail" loading="lazy" />
+            </div>
+            <div class="package-top">
+              <div class="package-name">Food Cart Package</div>
+              <div class="package-price">From &#8369;39,999</div>
+              <div class="package-tag">Best for: Mall / school kiosks</div>
+            </div>
+            <ul class="package-points">
+              <li>Cart + burner + uniforms</li>
+              <li>Initial inventory included</li>
+              <li>Training & opening support</li>
+            </ul>
+            <div class="package-actions">
+              <button class="btn-primary-ghost package-preview" data-poster="BOSS%20SIOAMI%20SECTION/Copy%20of%20foodcart.jpg">View full poster</button>
+              <button type="button" class="btn-solid package-claim" data-claim-package="Food Cart Package">Claim this package</button>
+            </div>
+          </article>
+
+          <article class="siomai-package-card popular" data-package-type="mobile">
+            <div class="package-thumb">
+              <img src="BOSS%20SIOAMI%20SECTION/Copy%20of%20bike.jpg" alt="Boss Siomai Bike Cart poster thumbnail" loading="lazy" />
+            </div>
+            <div class="package-top">
+              <div class="package-name">Bike Cart Package</div>
+              <div class="package-price">From &#8369;65,000</div>
+              <div class="package-tag">Best for: Mobile rounds / campuses</div>
+            </div>
+            <ul class="package-points">
+              <li>Bike cart with side tables</li>
+              <li>Top storage + detachable roofing</li>
+              <li>Starter inventory included</li>
+            </ul>
+            <div class="package-actions">
+              <button class="btn-primary-ghost package-preview" data-poster="BOSS%20SIOAMI%20SECTION/Copy%20of%20bike.jpg">View full poster</button>
+              <button type="button" class="btn-solid package-claim" data-claim-package="Bike Cart Package">Claim this package</button>
+            </div>
+          </article>
+
+          <article class="siomai-package-card" data-package-type="stationary">
+            <div class="package-thumb">
+              <img src="BOSS%20SIOAMI%20SECTION/Copy%20of%20kiosk.jpg" alt="Boss Siomai Kiosk poster thumbnail" loading="lazy" />
+            </div>
+            <div class="package-top">
+              <div class="package-name">Kiosk Package</div>
+              <div class="package-price">From &#8369;99,000</div>
+              <div class="package-tag">Best for: Malls / terminals</div>
+            </div>
+            <ul class="package-points">
+              <li>Full kiosk body + service counter</li>
+              <li>Electrical & lighting provisions</li>
+              <li>Initial stock + uniforms</li>
+            </ul>
+            <div class="package-actions">
+              <button class="btn-primary-ghost package-preview" data-poster="BOSS%20SIOAMI%20SECTION/Copy%20of%20kiosk.jpg">View full poster</button>
+              <button type="button" class="btn-solid package-claim" data-claim-package="Kiosk Package">Claim this package</button>
+            </div>
+          </article>
+
+          <article class="siomai-package-card reseller" data-package-type="reseller">
+            <div class="package-thumb">
+              <img src="assets/boss-siomai/reseller.jpg" alt="Boss Siomai Reseller poster thumbnail" loading="lazy" />
+            </div>
+            <div class="package-top">
+              <div class="package-name">Reseller Package</div>
+              <div class="package-price">Only &#8369;4,999</div>
+              <div class="package-tag">Best for: Home / side-income</div>
+            </div>
+            <ul class="package-points">
+              <li>Frozen siomai + sauces included</li>
+              <li>No franchise & royalty fee</li>
+              <li>Fast-moving products, easy start</li>
+            </ul>
+            <div class="package-actions">
+              <button class="btn-primary-ghost package-preview" data-poster="BOSS%20SIOAMI%20SECTION/eb0d382e-e825-499c-9b0a-7bd6acd6755d.jpg">View full poster</button>
+              <button type="button" class="btn-solid package-claim" data-claim-package="Reseller Package">Become a reseller</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="package-cta-row">
+          <a class="btn-solid" href="/#contact-email">Not sure? Message us to recommend a setup</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="siomai-apply-modal" id="siomaiApplyModal" aria-hidden="true" role="dialog" aria-label="Boss Siomai application form">
+      <div class="siomai-apply-backdrop" data-apply-close></div>
+      <div class="siomai-apply-panel">
+        <div class="siomai-apply-head">
+          <div class="siomai-apply-head-copy">
+            <span class="siomai-apply-pill">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 3v6M12 15v6M3 12h6M15 12h6M5.6 5.6l4.2 4.2M14.2 14.2l4.2 4.2M18.4 5.6l-4.2 4.2M9.8 14.2l-4.2 4.2" stroke-linecap="round"/>
+              </svg>
+              Franchise Application
+            </span>
+            <h3 id="siomaiApplyTitle">Boss Siomai Franchise Details</h3>
+            <p>Review investment details and submit your application inquiry.</p>
+          </div>
+          <button type="button" class="siomai-apply-close" aria-label="Close application form" data-apply-close>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="siomai-apply-body">
+          <div class="siomai-apply-summary-grid">
+            <section class="siomai-apply-summary-card">
+              <header>
+                <span class="siomai-apply-icon siomai-apply-icon-amber">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <rect x="3.5" y="6.5" width="17" height="12" rx="2.5"></rect>
+                    <path d="M3.5 10.5h17M8.5 14.5h3" stroke-linecap="round"></path>
+                  </svg>
+                </span>
+                <div>
+                  <h4>Investment Details</h4>
+                  <p>Estimated costs and agreement terms</p>
+                </div>
+              </header>
+
+              <dl class="siomai-apply-investment">
+                <div>
+                  <dt>Franchise Fee</dt>
+                  <dd id="siomaiApplyFee">PHP 39,999</dd>
+                </div>
+                <div>
+                  <dt>Total Package</dt>
+                  <dd id="siomaiApplyTotal">PHP 39,999</dd>
+                </div>
+                <div>
+                  <dt>Contract Term</dt>
+                  <dd id="siomaiApplyTerm">5 years</dd>
+                </div>
+                <div>
+                  <dt>Royalty Fee</dt>
+                  <dd id="siomaiApplyRoyalty">10% net income</dd>
+                </div>
+              </dl>
+            </section>
+
+            <section class="siomai-apply-summary-card">
+              <header>
+                <span class="siomai-apply-icon siomai-apply-icon-blue">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <rect x="5" y="7" width="14" height="12" rx="2"></rect>
+                    <path d="M9 7V5a3 3 0 016 0v2M10 12h4" stroke-linecap="round"></path>
+                  </svg>
+                </span>
+                <div>
+                  <h4>Complete Service Line</h4>
+                  <p>Support included in the franchise package</p>
+                </div>
+              </header>
+
+              <ul class="siomai-apply-services" id="siomaiApplyServices">
+                <li><span aria-hidden="true"></span><span>Store Setup Support</span></li>
+                <li><span aria-hidden="true"></span><span>Crew Training</span></li>
+                <li><span aria-hidden="true"></span><span>Supply Chain Access</span></li>
+              </ul>
+            </section>
+          </div>
+
+          <section class="siomai-apply-form-card">
+            <div class="siomai-apply-form-head">
+              <div>
+                <h4>Franchise Application Form</h4>
+                <p>Please complete your contact and business details.</p>
+              </div>
+              <span>Step 1 of 1</span>
+            </div>
+
+            <form class="siomai-apply-form kit-form" id="siomaiClaimForm" data-api-url="/api/inquiry" data-source="Boss Siomai Package Claim Form">
+              <input type="hidden" id="siomaiClaimInterest" name="franchise_interest" value="Boss Siomai - Food Cart Package" />
+              <input type="hidden" name="source" value="Boss Siomai Package Claim Form" />
+
+              <div class="siomai-apply-grid">
+                <label class="siomai-apply-field">
+                  <span>Full Name</span>
+                  <div class="siomai-apply-input-wrap">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path d="M12 12a4 4 0 100-8 4 4 0 000 8zM4 20a8 8 0 0116 0" stroke-linecap="round"></path>
+                    </svg>
+                    <input id="siomai-claim-name" name="name" type="text" placeholder="Enter your full name" required />
+                  </div>
+                </label>
+
+                <label class="siomai-apply-field">
+                  <span>Email Address</span>
+                  <div class="siomai-apply-input-wrap">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                      <path d="M3 8l9 6 9-6" stroke-linecap="round"></path>
+                    </svg>
+                    <input id="siomai-claim-email" name="email" type="email" placeholder="Enter your email" />
+                  </div>
+                </label>
+
+                <label class="siomai-apply-field">
+                  <span>Phone Number</span>
+                  <div class="siomai-apply-input-wrap">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path d="M5 4h3l2 5-2 1.5a14 14 0 006.5 6.5L16 15l5 2v3a2 2 0 01-2 2A17 17 0 013 6a2 2 0 012-2z" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                    <input id="siomai-claim-phone" name="phone" type="tel" placeholder="Enter your phone number" required />
+                  </div>
+                </label>
+
+                <label class="siomai-apply-field">
+                  <span>Preferred Location</span>
+                  <div class="siomai-apply-input-wrap">
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                      <path d="M12 22s7-4.4 7-12a7 7 0 10-14 0c0 7.6 7 12 7 12z"></path>
+                      <circle cx="12" cy="10" r="2.5"></circle>
+                    </svg>
+                    <input id="siomai-claim-location" name="location" type="text" placeholder="City/Province" />
+                  </div>
+                </label>
+              </div>
+
+              <label class="siomai-apply-field">
+                <span>Business Experience</span>
+                <div class="siomai-apply-select-wrap">
+                  <select id="siomai-claim-experience" name="experience">
+                    <option value="">Select your experience level</option>
+                    <option value="Beginner / No prior business">Beginner / No prior business</option>
+                    <option value="Some business experience">Some business experience</option>
+                    <option value="Experienced entrepreneur">Experienced entrepreneur</option>
+                  </select>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M6 9l6 6 6-6" stroke-linecap="round"></path>
+                  </svg>
+                </div>
+              </label>
+
+              <label class="siomai-apply-field">
+                <span>Message / Questions</span>
+                <textarea id="siomai-claim-message" name="message" rows="5" placeholder="Tell us about your franchise goals, target area, and questions..." required></textarea>
+              </label>
+
+              <div class="siomai-apply-actions">
+                <p>We'll contact you within <strong>1-2 business days</strong>.</p>
+                <button type="submit" class="siomai-apply-submit">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <path d="M22 2L11 13" stroke-linecap="round"></path>
+                    <path d="M22 2L15 22l-4-9-9-4 20-7z" stroke-linejoin="round"></path>
+                  </svg>
+                  Submit Application
+                </button>
+              </div>
+              <p class="siomai-apply-status" data-form-status style="display:none;"></p>
+            </form>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <!-- Poster modal -->
+    <div class="package-modal" id="packageModal" aria-hidden="true" role="dialog">
+      <div class="package-modal-backdrop"></div>
+      <div class="package-modal-content">
+        <button class="package-modal-close" type="button" aria-label="Close poster">&times;</button>
+        <img id="packageModalImg" alt="Package poster preview" />
+      </div>
+    </div>
+
+    <section class="siomai-master-embed" id="master-franchise">
+      <div id="masterCanvasMount" class="siomai-canvas-mount" aria-label="Boss Siomai Master Franchise Canvas"></div>
+    </section>
+
+    <section class="siomai-inquiry-react" id="siomai-inquiry">
+      <div id="siomaiInquiryMount" aria-label="Boss Siomai Inquiry Preview"></div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+      <footer class="site-footer footer-v2">
+    <div class="footer-wrap">
+      <div class="footer-top">
+        <section class="brand-block" aria-label="Company info">
+          <h3 class="brand-title">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" width="16" height="16">
+                <path d="M3 18h18" />
+                <path d="M5 18V9" />
+                <path d="M9 18V6" />
+                <path d="M13 18V11" />
+                <path d="M17 18V7" />
+                <path d="M21 18V13" />
+                <path d="M5 9c2.5 0 2.5-3 5-3s2.5 3 5 3 2.5-2 5-2" />
+              </svg>
+            </span>
+            HHC Franchise Hub
+          </h3>
+          <p class="brand-desc">
+            Building successful franchise businesses across the Philippines with proven systems and ongoing support.
+          </p>
+        </section>
+        <section class="footer-col" aria-label="Our Brands">
+          <h4>Our Brands</h4>
+          <ul>
+            <li><a href="/bigstop">BigStop</a></li>
+            <li><a href="/herrera-pharmacy">Herrera Pharmacy</a></li>
+            <li><a href="/boss-siomai">Boss Siomai</a></li>
+            <li><a href="/boss-chickn">Boss Chickn</a></li>
+            <li><a href="/boss-fries">Boss Fries</a></li>
+            <li><a href="/burger2go">Burger2Go</a></li>
+            <li><a href="/noodle-king">Noodle King</a></li>
+          </ul>
+        </section>
+
+        <section class="footer-col" aria-label="Services">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="/#franchises">Franchise Opportunities</a></li>
+            <li><a href="/#about">Business Training</a></li>
+            <li><a href="/branches">Location Assistance</a></li>
+            <li><a href="/#contact-email">Marketing Support</a></li>
+          </ul>
+        </section>
+
+        <section class="footer-col" aria-label="Connect">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+          </ul>
+        </section>
+      </div>
+
+      <div class="footer-bottom">
+        <nav class="footer-legal" aria-label="Legal links">
+          <a href="#">Terms &amp; Conditions</a>
+          <a href="#">Privacy Policy</a>
+          <a href="/faqs">FAQs</a>
+        </nav>
+
+        <p class="footer-copy">&copy; 2026 HHC Franchise Hub. All Rights Reserved.</p>
+
+        <div class="footer-qr">
+
+          <a href="https://callingcard.vercel.app/" class="footer-qr-link" target="_blank" rel="noopener noreferrer" aria-label="Open digital calling card">
+
+            <img src="callingcard-qr.png" alt="QR code to HHC calling card" class="footer-qr-img" loading="lazy" decoding="async" />
+
+            <span>Scan for Calling Card</span>
+
+          </a>
+
+        </div>
+
+        <div class="footer-socials" aria-label="Social media icons">
+          <a href="https://api.whatsapp.com/send?phone=+639065032208" aria-label="WhatsApp" class="social-btn" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.52 0 .2 5.32.2 11.86c0 2.09.55 4.14 1.6 5.95L0 24l6.37-1.67a11.84 11.84 0 0 0 5.69 1.45h.01c6.54 0 11.86-5.32 11.86-11.86 0-3.17-1.23-6.15-3.41-8.44Zm-8.46 18.3h-.01a9.92 9.92 0 0 1-5.05-1.39l-.36-.21-3.78.99 1.01-3.69-.23-.38a9.9 9.9 0 0 1-1.52-5.24C2.12 6.39 6.59 1.92 12.06 1.92c2.65 0 5.15 1.03 7.02 2.9a9.86 9.86 0 0 1 2.91 7.03c0 5.47-4.46 9.93-9.93 9.93Zm5.45-7.44c-.3-.15-1.77-.87-2.05-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.78-1.47-1.75-1.65-2.04-.17-.3-.02-.45.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.48-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.03-1.05 2.5 0 1.47 1.08 2.88 1.23 3.08.15.2 2.11 3.23 5.11 4.53.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.11.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35Z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/" aria-label="Facebook" class="social-btn" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07c0 6.02 4.39 11 10.13 11.93v-8.44H7.08v-3.49h3.05V9.41c0-3.03 1.79-4.7 4.54-4.7 1.31 0 2.69.24 2.69.24v2.97h-1.52c-1.5 0-1.97.94-1.97 1.9v2.28h3.35l-.54 3.49h-2.81V24C19.61 23.07 24 18.09 24 12.07Z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/" aria-label="Instagram" class="social-btn" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.75 2h8.5A5.76 5.76 0 0 1 22 7.75v8.5A5.76 5.76 0 0 1 16.25 22h-8.5A5.76 5.76 0 0 1 2 16.25v-8.5A5.76 5.76 0 0 1 7.75 2Zm0 1.8A3.96 3.96 0 0 0 3.8 7.75v8.5a3.96 3.96 0 0 0 3.95 3.95h8.5a3.96 3.96 0 0 0 3.95-3.95v-8.5a3.96 3.96 0 0 0-3.95-3.95h-8.5Zm8.95 1.35a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating CTA -->
+  <script type="module" src="/src/siomai-master-embed-main.jsx"></script>
+  <script type="module" src="/src/siomai-inquiry-main.jsx"></script>
+  <script src="script.js"></script>
+  <script>
+    // Background audio autoplay with play/pause toggle
+    (function initPageAudio() {
+      const audio = document.getElementById('bg-audio');
+      const toggle = document.getElementById('audioToggle');
+      if (!audio || !toggle) return;
+
+      const tryPlay = () => audio.play().catch(() => {});
+      const update = () => {
+        const playing = !audio.paused;
+        toggle.textContent = playing ? 'Pause Music' : 'Play Music';
+        toggle.setAttribute('aria-pressed', playing.toString());
+      };
+
+      tryPlay();
+      update();
+
+      const resume = () => {
+        tryPlay();
+        update();
+        if (!audio.paused) {
+          ['click', 'touchstart', 'keydown'].forEach(evt =>
+            document.removeEventListener(evt, resume, true)
+          );
+        }
+      };
+      ['click', 'touchstart', 'keydown'].forEach(evt =>
+        document.addEventListener(evt, resume, { capture: true, passive: true })
+      );
+
+      toggle.addEventListener('click', () => {
+        if (audio.paused) {
+          tryPlay();
+        } else {
+          audio.pause();
+        }
+        update();
+      });
+
+      audio.addEventListener('play', update);
+      audio.addEventListener('pause', update);
+    })();
+
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
