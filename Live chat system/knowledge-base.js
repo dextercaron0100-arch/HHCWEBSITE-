@@ -1,7 +1,7 @@
 const WEBSITE_PROFILE = {
   businessName: "HHC Franchise Hub",
-  websiteUrl: "https://www.hhcfranchisehub.com.ph",
-  faqUrl: "https://www.hhcfranchisehub.com.ph/faqs",
+  websiteUrl: "https://hhcfranchisehub.com.ph",
+  faqUrl: "https://hhcfranchisehub.com.ph/faqs",
   tagline: "Where Businesses Begin and Legacies Grow.",
   description:
     "HHC Franchise Hub is a strategic platform for the next generation of Filipino entrepreneurs, focused on building structured, scalable, and sustainable franchise systems.",
